@@ -1,3 +1,13 @@
+# LEGACY Program — experimental interface
+
+This repository contains a React/TypeScript application and a separate `statique/` implementation associated with the LEGACY applied cybernetics programme. It is an exploratory software project; the presence of a dashboard or model does not establish independent validation or operational capability. See [the standalone directory](statique/README.md) for its own documentation.
+
+François Mathieu · Lux Ferox Independent Research · [ORCID](https://orcid.org/0009-0008-9301-9793) · [Website](https://www.luxferox.eu/).
+
+No root license was identified during this audit; individual files may carry notices. Original template setup instructions follow.
+
+---
+
 <div align="center">
 <img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
 </div>
